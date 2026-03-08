@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.envrc
+.claude/
+memory.db
+vector_store.db
+*.db
